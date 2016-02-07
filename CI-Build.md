@@ -13,3 +13,9 @@ The various build steps are:  (The job links are snapshots; new jobs could repla
 * [Deploy](http://172.16.0.81:8080/job/medics_CI_custom_deploy_matrix/) to QA
 * [Functional Tests](http://172.16.0.81:8080/job/medics_CI_custom_fuctional_test/) on QA
 * Package Promote [Phar](http://172.16.0.81:8080/job/medics_CI_4_1_202_Automation_Promote_Phar/), [Reg](http://172.16.0.81:8080/job/medics_CI_4_1_202_Automation_Promote_Reg/) and [Core](http://172.16.0.81:8080/job/medics_CI_4_1_202_Automation_Promote_Core/)
+
+
+### Building Medics @UBQ
+
+* Each of the Medics build stages are parameterised that pass pre-defined parameters to the build and further pass them to the downstream jobs.
+* 
