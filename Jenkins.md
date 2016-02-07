@@ -15,7 +15,9 @@
 * Jenkins user: `jenkins`
 * **Backup: The complete `/var/lib/jenkins` need to be backed up at least once a day**
 
-Note: The list of jenkins `plugins` can be found at `/var/lib/jenkins/plugins`.
+### Jenkins Plugins
+
+* The list of jenkins `plugins` can be found at `/var/lib/jenkins/plugins`.
 
 
 
