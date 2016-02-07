@@ -1,5 +1,5 @@
 
-GitLab is the source management tool for Medics.  The flavour used is a community edition with version `GitLab 7.9.0 16d6f0e`.  Visit http://gitlab/help for documentation on GitLab and its uses.
+GitLab is the source management tool for Medics.  The flavour used is a community edition with version `GitLab 7.9.0 16d6f0e`.  Visit http://gitlab/help for documentation on Administration of GitLab including Backup and User Management.
 
 Login: `buildadm` is the administrator and build management account used to manage GitLab.
 
