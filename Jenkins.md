@@ -17,7 +17,7 @@
 
 ### Jenkins Plugins
 
-* The list of jenkins `plugins` can be found at `/var/lib/jenkins/plugins`.
+* The list of jenkins `plugins` can be found at `/var/lib/jenkins/plugins`
 
 
 
