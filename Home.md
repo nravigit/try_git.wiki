@@ -7,3 +7,4 @@ Login: `buildadm` is the administrator and build management account used to mana
 * Repositories: Medics GitLab repositories are under `/var/opt/gitlab/git-data` owned by user `git`.
 * Backup: GitLab runs a backup daily configured as a cron job.
 `00 1 * * * gitlab-rake gitlab:backup:create && /bin/cp /home/backups/``ls -r /home/backups |head -1`` /backupmount/.`
+Apart from git-data, the `/etc/gitlab` is also backed up by calling 172.16.0.82:/etc_git_backup.sh
