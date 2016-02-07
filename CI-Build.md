@@ -4,12 +4,12 @@
 
 ### @UBQ
 
-The various build steps are:
+The various build steps are:  (The job links are snapshots; new jobs could replace based on the git branch)
 
-* PharLite WAR: Built from git repository `git@gitlab:medics/medicslite-phar-proj.git`
-* RegLite WAR : Built from git repository `git@gitlab:medics/medics-reg.git`
-* Resources : Built from git repository `git@gitlab:medics/Haryana-dev-implProj.git`
-* Core WAR : Built from git repository `git@gitlab:medics/Medics.git`
-* Deploy to QA
-* Functional Tests on QA
-* Package Promote
+* [PharLite WAR](http://172.16.0.81:8080/job/medics_CI_custom_pharlite_war/): Built from git repository `git@gitlab:medics/medicslite-phar-proj.git`
+* [RegLite WAR](http://172.16.0.81:8080/job/medics_CI_custom_reglite_war/) : Built from git repository `git@gitlab:medics/medics-reg.git`
+* [Resources](http://172.16.0.81:8080/job/medics_CI_custom_resources/) : Built from git repository `git@gitlab:medics/Haryana-dev-implProj.git`
+* [Core WAR](http://172.16.0.81:8080/job/medics_CI_custom_Automation_War/) : Built from git repository `git@gitlab:medics/Medics.git`
+* [Deploy](http://172.16.0.81:8080/job/medics_CI_custom_deploy_matrix/) to QA
+* [Functional Tests](http://172.16.0.81:8080/job/medics_CI_custom_fuctional_test/) on QA
+* Package Promote [Phar](http://172.16.0.81:8080/job/medics_CI_4_1_202_Automation_Promote_Phar/), [Reg](http://172.16.0.81:8080/job/medics_CI_4_1_202_Automation_Promote_Reg/) and [Core](http://172.16.0.81:8080/job/medics_CI_4_1_202_Automation_Promote_Core/)
