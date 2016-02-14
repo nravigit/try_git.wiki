@@ -48,7 +48,7 @@ The various build steps are:  (The job links are snapshots; new jobs could repla
 |fetch_war_core|Dev + Staging|Sub target to download Core war file from Artifactory|
 |fetch_war_resources|Dev + Staging|Sub target to download Resources tar file from Artifactory|
 |fetch_war_phar|Dev + Staging|Sub target to download Pharlite war file from Artifactory|
-|fetch_war_reg||Dev + Staging|Sub target to download Reglite war file from Artifactory|
+|fetch_war_reg|Dev + Staging|Sub target to download Reglite war file from Artifactory|
 |apply_context|Dev + Staging|Main target to apply env. specifics to war files before deploy|
 |apply_context_phar|Dev + Staging|Apply env. specifics to Pharlite war file before deploy|
 |apply_context_reg|Dev + Staging|Apply env. specifics to Reglite war file before deploy|
