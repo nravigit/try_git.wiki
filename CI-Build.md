@@ -21,3 +21,7 @@ The various build steps are:  (The job links are snapshots; new jobs could repla
 * The build jobs are chained to be run as a downstream of the pervious build job.
 * The builds are run the order -> Pharlite war->Regulate war->Resources->Core war.
 * Further on, the deploy jobs are run with the Matrix configuration that can run simultaneous deployment.
+* Build Parameter `ARTIFACT_VERSION` is key to the build that decides on the version to be built and deployed.
+* All of the build is controlled by the make file `Medics/Makefile`.
+* The helper scripts called by the `Makefile` are stored under `Medics/antbuild/ci_scripts`.
+* 
