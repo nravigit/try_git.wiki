@@ -35,17 +35,17 @@ The various build steps are:  (The job links are snapshots; new jobs could repla
 |local_package_build|Dev + Staging|Main target to build Core War|
 |war_build|Dev + Staging|Sub target to build Core War|
 |copy_war|Dev + Staging|Copy Resources and Sql to Dist folder|
-|artifactory_deploy|Dev + Staging|Deploy war files to Artifactory|
+|artifactory_deploy|Dev + Staging|Deploy Core war to Artifactory|
 |hmis_pharlite|Dev + Staging|Main target to build Pharlite war|
 |hmis_reglite|Dev + Staging|Main target to build Reglite war|
-|hmis_pharlite_war|Dev + Staging|S
-`hmis_pharlite_artifactory_deploy:`
-`hmis_pharlite_tag:`
-`hmis_reglite_war:`
-`hmis_reglite_artifactory_deploy:`
-`hmis_reglite_tag:`
-`fetch_war: fetch_war_core fetch_war_reg fetch_war_phar`
-`fetch_war_core: fetch_war_resources`
+|hmis_pharlite_war|Dev + Staging|Sub target to build Pharlite war|
+|hmis_pharlite_artifactory_deploy|Dev + Staging|Sub target to deploy Pharlite war to Artifactory|
+|hmis_pharlite_tag|Dev + Staging|Sub target to tag Pharlite war build|
+|hmis_reglite_war|Dev + Staging|Sub target to build Reglite war|
+|hmis_reglite_artifactory_deploy|Dev + Staging|Sub target to deploy Reglite war to Artifactory|
+|hmis_reglite_tag|Dev + Staging|Sub target to tag Reglite war|
+|fetch_war|Dev + Staging|Main target to download war files from artifactory|
+|fetch_war_core|Dev + Staging|
 `fetch_war_resources:`
 `fetch_war_phar:`
 `fetch_war_reg:`
