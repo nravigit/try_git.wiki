@@ -27,18 +27,16 @@ The various build steps are:  (The job links are snapshots; new jobs could repla
 
 #### Makefile targets
 
-`switch_promote:`
-Scope: Staging
-
-`switch_promote_reg:`
-
-`switch_promote_par:`
-
-`local_package_build: war_build copy_war artifactory_deploy`
-`war_build:`
-`copy_war:`
-`artifactory_deploy:`
-`hmis_pharlite: hmis_pharlite_war hmis_pharlite_artifactory_deploy`
+| Target | Scope | Function | 
+|:-------:|-------|-------| 
+|switch_promote| Staging | Switch jenkins workspace to the promoted tag for Core |
+|switch_promote_reg| Staging | Switch jenkins workspace to the promoted tag for Reglite |
+|switch_promote_phar| Staging | Switch jenkins workspace to the promoted tag for Pharlite |
+|local_package_build| Dev + Staging | Main target to build Core War |
+|war_build| Dev + Staging | Sub target to build Core War |
+|copy_war| Dev + Staging | Copy Resources and Sql to Dist folder |
+|artifactory_deploy| Dev + Staging | Deploy war files to Artifactory |
+|hmis_pharlite
 `hmis_reglite: hmis_reglite_war hmis_reglite_artifactory_deploy`
 `hmis_pharlite_war:`
 `hmis_pharlite_artifactory_deploy:`
