@@ -7,6 +7,7 @@
 * Jenkins user: `jenkins`
 * **Backup: The complete `/var/lib/jenkins` need to be backed up at least once a day**
 * Build Nodes: See [here](http://172.16.0.82/medics/Medics/wikis/UBQ_Jenkins_Build_Node)
+* Login `buildadm` is used to connect to the Git repositories over `SSH`.
 
 ### Jenkins @ Staging/Haryana
 
@@ -14,6 +15,7 @@
 * Jenkins Home:  `/var/lib/jenkins`
 * Jenkins user: `jenkins`
 * **Backup: The complete `/var/lib/jenkins` need to be backed up at least once a day**
+* Login `buildadm` is used to connect to the Git repositories over `SSH`.
 
 ### Jenkins Plugins
 
