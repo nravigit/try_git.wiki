@@ -54,15 +54,15 @@ The various build steps are:  (The job links are snapshots; new jobs could repla
 |apply_context_reg|Dev + Staging|Apply env. specifics to Reglite war file before deploy|
 |apply_context_core|Dev + Staging|Apply env. specifics to Core war file before deploy|
 |deploy|Dev + Staging|Main target to deploy|
-`deploy_core: fetch_war_core fetch_war_resources apply_context_core resources deploy_appln_core`
-`deploy_reg: fetch_war_reg apply_context_reg deploy_appln_reg`
-`deploy_phar: fetch_war_war apply_context_phar deploy_appln_phar`
-`deploy_db: db_scripts exec_db_scripts`
-`fetch_tar:`
-`db_scripts: fetch_tar`
-`deploy_appln: deploy_appln_core deploy_appln_phar deploy_appln_reg`
-`deploy_appln_core:`
-`deploy_appln_phar:`
-`deploy_appln_reg:`
-`resources:`
-`exec_db_scripts:` 
+|deploy_core|Dev + Staging|Sub target to deploy Core|
+|deploy_reg|Dev + Staging|Sub target to deploy Reglite|
+|deploy_phar|Dev + Staging|Sub target to deploy Pharlite|
+|deploy_db|Dev + Staging|Deploy/Run db scripts|
+|fetch_tar|Dev + Staging|Download db scripts from Artifactory for deployment|
+|db_scripts|Dev + Staging|Extract db scripts from tar ball|
+|deploy_appln|Dev + Staging|Main target to deploy War files|
+|deploy_appln_core|Dev + Staging|Sub target to deploy Core war|
+|deploy_appln_phar|Dev + Staging|Sub target to deploy Pharlite war|
+|deploy_appln_reg|Dev + Staging|Sub target to deploy Regulate war|
+|resources|Dev + Staging|Extract resources tar ball|
+|exec_db_scripts|Dev + Staging|Execute db scripts|
