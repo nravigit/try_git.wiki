@@ -66,3 +66,17 @@ The various build steps are:  (The job links are snapshots; new jobs could repla
 |deploy_appln_reg|Dev + Staging|Sub target to deploy Regulate war|
 |resources|Dev + Staging|Extract resources tar ball|
 |exec_db_scripts|Dev + Staging|Execute db scripts|
+
+#### Build Parameters
+
+
+|Parameter|Scope|Purpose
+|---------|---------|----------|
+|deploy_env|Dev + Staging|Identifies the environment to be deployed in, typical QA, Stage1, Prod2...|
+|ARTIFACTORY_VERSION|Dev + Staging|Identifies/Passes versions of War/packages to be built/deployed
+|WAR_FILE|Dev + Staging|Same as ARTIFACTORY_VERSION|
+|FOLDERNAME|Dev + Staging|Passes resources information to Core war build|
+|BRANCH|Dev + Staging|Identifies the git branch to be used in build|
+|ARTIFACT_VERSION_IMPL|Dev + Staging|Passes resources information to Core war build|
+|WORKSPACE_IMPL|Dev + Staging|Passes resources information to Core war build|
+|FOLDERNAME_IMPL|Dev + Staging|Passes resources information to Core war build|
