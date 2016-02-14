@@ -44,16 +44,16 @@ The various build steps are:  (The job links are snapshots; new jobs could repla
 |hmis_reglite_war|Dev + Staging|Sub target to build Reglite war|
 |hmis_reglite_artifactory_deploy|Dev + Staging|Sub target to deploy Reglite war to Artifactory|
 |hmis_reglite_tag|Dev + Staging|Sub target to tag Reglite war|
-|fetch_war|Dev + Staging|Main target to download war files from artifactory|
-|fetch_war_core|Dev + Staging|
-`fetch_war_resources:`
-`fetch_war_phar:`
-`fetch_war_reg:`
-`apply_context_phar:`
-`apply_context_reg:`
-`apply_context_core:`
-`apply_context: apply_context_core apply_context_phar apply_context_reg`
-`deploy: fetch_war apply_context deploy_appln`
+|fetch_war|Dev + Staging|Main target to download war files from Artifactory|
+|fetch_war_core|Dev + Staging|Sub target to download Core war file from Artifactory|
+|fetch_war_resources|Dev + Staging|Sub target to download Resources tar file from Artifactory|
+|fetch_war_phar|Dev + Staging|Sub target to download Pharlite war file from Artifactory|
+|fetch_war_reg||Dev + Staging|Sub target to download Reglite war file from Artifactory|
+|apply_context|Dev + Staging|Main target to apply env. specifics to war files before deploy|
+|apply_context_phar|Dev + Staging|Apply env. specifics to Pharlite war file before deploy|
+|apply_context_reg|Dev + Staging|Apply env. specifics to Reglite war file before deploy|
+|apply_context_core|Dev + Staging|Apply env. specifics to Core war file before deploy|
+|deploy|Dev + Staging|Main target to deploy|
 `deploy_core: fetch_war_core fetch_war_resources apply_context_core resources deploy_appln_core`
 `deploy_reg: fetch_war_reg apply_context_reg deploy_appln_reg`
 `deploy_phar: fetch_war_war apply_context_phar deploy_appln_phar`
