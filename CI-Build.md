@@ -70,7 +70,7 @@ The various build steps are:  (The job links are snapshots; new jobs could repla
 #### Build Parameters
 
 
-|Parameter|Scope|Purpose
+|Parameter|Scope|Purpose|
 |---------|---------|----------|
 |deploy_env|Dev + Staging|Identifies the environment to be deployed in, typical QA, Stage1, Prod2...|
 |ARTIFACTORY_VERSION|Dev + Staging|Identifies/Passes versions of War/packages to be built/deployed
