@@ -18,4 +18,6 @@ The various build steps are:  (The job links are snapshots; new jobs could repla
 ### Building Medics @UBQ
 
 * Each of the Medics build stages are parameterised that pass pre-defined parameters to the build and further pass them to the downstream jobs.
-* 
+* The build jobs are chained to be run as a downstream of the pervious build job.
+* The builds are run the order -> Pharlite war->Regulate war->Resources->Core war.
+* Further on, the deploy jobs are run with the Matrix configuration that can run simultaneous deployment.
