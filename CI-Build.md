@@ -24,4 +24,47 @@ The various build steps are:  (The job links are snapshots; new jobs could repla
 * Build Parameter `ARTIFACT_VERSION` is key to the build that decides on the version to be built and deployed.
 * All of the build is controlled by the make file `Medics/Makefile`.
 * The helper scripts called by the `Makefile` are stored under `Medics/antbuild/ci_scripts`.
-* 
+
+#### Makefile targets
+
+`switch_promote:`
+Scope: Staging
+
+`switch_promote_reg:`
+
+`switch_promote_par:`
+
+`local_package_build: war_build copy_war artifactory_deploy`
+`war_build:`
+`copy_war:`
+`artifactory_deploy:`
+`hmis_pharlite: hmis_pharlite_war hmis_pharlite_artifactory_deploy`
+`hmis_reglite: hmis_reglite_war hmis_reglite_artifactory_deploy`
+`hmis_pharlite_war:`
+`hmis_pharlite_artifactory_deploy:`
+`hmis_pharlite_tag:`
+`hmis_reglite_war:`
+`hmis_reglite_artifactory_deploy:`
+`hmis_reglite_tag:`
+`fetch_war: fetch_war_core fetch_war_reg fetch_war_phar`
+`fetch_war_core: fetch_war_resources`
+`fetch_war_resources:`
+`fetch_war_phar:`
+`fetch_war_reg:`
+`apply_context_phar:`
+`apply_context_reg:`
+`apply_context_core:`
+`apply_context: apply_context_core apply_context_phar apply_context_reg`
+`deploy: fetch_war apply_context deploy_appln`
+`deploy_core: fetch_war_core fetch_war_resources apply_context_core resources deploy_appln_core`
+`deploy_reg: fetch_war_reg apply_context_reg deploy_appln_reg`
+`deploy_phar: fetch_war_war apply_context_phar deploy_appln_phar`
+`deploy_db: db_scripts exec_db_scripts`
+`fetch_tar:`
+`db_scripts: fetch_tar`
+`deploy_appln: deploy_appln_core deploy_appln_phar deploy_appln_reg`
+`deploy_appln_core:`
+`deploy_appln_phar:`
+`deploy_appln_reg:`
+`resources:`
+`exec_db_scripts:` 
