@@ -45,7 +45,7 @@ e. Synchronise
 * Clone to the synchronised repositories 
 * SSH RSA Keys based connection
 
-a. Steps
+--Steps--
 
 * Create SSH RSA keys on your client machine
 * "Append" the SSH public keys to 10.188.8.14:/home/buildadm/.ssh/authorized_keys
