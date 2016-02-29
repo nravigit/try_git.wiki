@@ -7,9 +7,9 @@ Sync_HOME: `/home/buildadm/remote`, `/home/buildadm/local`
 Clone: UBQ Git -> /home/buildadm/remote/<reponame>
 Local repository: /home/buildadm/local/<reponame>.git
 
--- Steps to create synchronisation for a new repository --
+### Steps to create synchronisation for a new repository ###
 
-1. A clone of Medics git repository is set up at Haryana DC `10.188.8.14:/home/buildadm/remote`
+A clone of Medics git repository is set up at Haryana DC `10.188.8.14:/home/buildadm/remote`
 
 a. Create a local repository
 
@@ -34,13 +34,13 @@ e. Synchronise
 * `./sync`
 * The new repository will be synced from UBQ every 10 minutes
 
-3. The following repositories have already been configured for synchronisation
+### The following repositories have already been configured for synchronisation
 
 * Medics
 * medicslist-phar-proj
 * medics-reg
 
-4. How to clone to a new workspace
+### How to clone to a new workspace
 
 * Clone to the synchronised repositories 
 * SSH RSA Keys based connection
